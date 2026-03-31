@@ -1,0 +1,20 @@
+# 분리된 오디오 결과
+00_vocal_separation/result/
+
+# WhisperX 결과 (JSON/SRT)
+01_make_srt/result/
+
+# MP3 및 WAV 파일
+*.mp3
+*.wav
+
+# SRT 결과 (mp3 폴더 내)
+mp3/*.srt
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
